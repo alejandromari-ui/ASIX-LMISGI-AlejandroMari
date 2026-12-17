@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="UTF-8">
+        <title></title>
+</head>
+<body>
+
+<script>
+    function lletraDni(numero) {
+        var lletres = "TRWAGMYFPDXBNJZSQVHLCKET";
+
+        var residu = numero % 23;
+
+        return lletres.charAt(residu);
+    }
+
+    var numero = prompt("Introdueix el número del teu DNI:");
+
+    var lletra = lletraDni(parseInt(numero));
+
+    alert("La seva lletra és " + lletra);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+var mesos = [
+    "gener",
+    "febrer",
+    "març",
+    "abril",
+    "maig",
+    "juny",
+    "juliol",
+    "agost",
+    "setembre",
+    "octubre",
+    "novembre",
+    "desembre"
+];
+
+var numero = prompt("Introdueix un número de mes (1-12):");
+
+if (numero >= 1 && numero <= 12) {
+    alert("El mes és: " + mesos[numero - 1]);
+} else {
+    alert("Número de mes incorrecte");
+}

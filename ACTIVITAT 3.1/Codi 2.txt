@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title></title>
+    </head>
+    <body>
+       <script>
+            let número = Number(prompt("Di un numero"));
+
+            if (número%2==0) {
+                alert("Parell"); 
+            } else {
+                alert("Senar");
+            }
+       </script>
+   </body>
+</html>
